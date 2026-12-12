@@ -3,6 +3,8 @@
 
 此專案採用google live translate api,需輸入您個人的api token,目前測試免費額度非常夠用
 
+## 如何註冊取得Gemini api token
+https://aistudio.google.com/
 
 ## 使用方法
 1. 下載壓縮檔解壓縮至資料夾
